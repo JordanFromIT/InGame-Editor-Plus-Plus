@@ -1135,12 +1135,17 @@ function SetImprovementsData(data, options)
 			end
 
 		-- Yield changes from adjacent to other Improvements
-			for row in GameInfo.Improvement_AdjacentImprovementYieldChanges(item.condition) do
-				local improvement = GameInfo.Improvements[row.OtherImprovementType];
-				if improvement then
-					table.insert(item.yieldChanges, { yieldType = row.YieldType, yield = row.Yield, name = L(improvement.Description), type = "IMPROVEMENT", cause = adjacentToCause });
-				else
-					ReportBadRef("Improvement_AdjacentImprovementYieldChanges", row.OtherImprovementType, item.type);
+			-- Guard: Vox Populi removed this table (replaced by Improvement_YieldPerXAdjacentImprovement).
+			-- Calling a non-existent GameInfo table is a nil call that aborts IGE+ startup, so skip it
+			-- when the table is absent. This keeps IGE+ working on newer VP databases (5.x+).
+			if GameInfo.Improvement_AdjacentImprovementYieldChanges then
+				for row in GameInfo.Improvement_AdjacentImprovementYieldChanges(item.condition) do
+					local improvement = GameInfo.Improvements[row.OtherImprovementType];
+					if improvement then
+						table.insert(item.yieldChanges, { yieldType = row.YieldType, yield = row.Yield, name = L(improvement.Description), type = "IMPROVEMENT", cause = adjacentToCause });
+					else
+						ReportBadRef("Improvement_AdjacentImprovementYieldChanges", row.OtherImprovementType, item.type);
+					end
 				end
 			end
 		end

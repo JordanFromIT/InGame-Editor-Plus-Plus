@@ -3,9 +3,9 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Default</Configuration>
     <ProjectGuid>{66eadccc-2daf-466b-b97f-59a8942741ce}</ProjectGuid>
-    <Name>InGame Editor+</Name>
-    <Guid>170c8ed1-b516-4fe2-b571-befeac39d220</Guid>
-    <ModVersion>46</ModVersion>
+    <Name>InGame Editor++</Name>
+    <Guid>017a9a61-8562-4331-891d-c26cfef72d2f</Guid>
+    <ModVersion>47</ModVersion>
     <Stability>Stable</Stability>
     <Teaser>[COLOR_GREEN]Change terrain, units, cities, ...[ENDCOLOR]</Teaser>
     <Description>[ICON_CAPITAL] IGE [ICON_CAPITAL]
@@ -28,8 +28,11 @@
 [NEWLINE][ICON_CAPITAL] [COLOR:250:215:60:255]IGE+ Version[ENDCOLOR] [ICON_CAPITAL]
 [NEWLINE]"[COLOR:250:215:60:255]Plus[ENDCOLOR]" version forked by [COLOR:40:250:140:255]N.Core[ENDCOLOR] that adds more QoL changes to the mod.
 [NEWLINE]This version added the capability to take advantage additional contents from [COLOR:255:200:10:255]Community Patch Project[ENDCOLOR].
-[NEWLINE]Also adds support for [COLOR:150:160:255:255]More Wonders for VP[ENDCOLOR] mod by [COLOR:240:120:130:255]adan_enslavo[ENDCOLOR].</Description>
-    <Authors>DonQuiche, N.Core</Authors>
+[NEWLINE]Also adds support for [COLOR:150:160:255:255]More Wonders for VP[ENDCOLOR] mod by [COLOR:240:120:130:255]adan_enslavo[ENDCOLOR].
+[NEWLINE]
+[NEWLINE][ICON_CAPITAL] [COLOR:250:215:60:255]IGE++[ENDCOLOR] [ICON_CAPITAL]
+[NEWLINE]"[COLOR:250:215:60:255]++[ENDCOLOR]" fork that fixes startup crashes on modern [COLOR:255:200:10:255]Vox Populi 5.x[ENDCOLOR] (removed database tables).</Description>
+    <Authors>DonQuiche, N.Core, JordanFromIT</Authors>
     <SpecialThanks>CivFanatics, the folks lurking there, Ne Ko Chan and the translators</SpecialThanks>
     <AffectsSavedGames>false</AffectsSavedGames>
     <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
@@ -37,8 +40,8 @@
     <SupportsMultiplayer>false</SupportsMultiplayer>
     <SupportsHotSeat>true</SupportsHotSeat>
     <SupportsMac>true</SupportsMac>
-    <AssemblyName>InGame Editor+</AssemblyName>
-    <RootNamespace>InGame Editor+</RootNamespace>
+    <AssemblyName>InGame Editor++</AssemblyName>
+    <RootNamespace>InGame Editor++</RootNamespace>
     <ModReferences>
       <Association>
         <Type>Mod</Type>
