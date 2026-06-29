@@ -88,6 +88,7 @@ end
 
 -------------------------------------------------------------------------------------------------
 function AppendClassToHelp(item)
+	if not item.class then return end
 	if not item.help then
 		item.help = ""
 	elseif item.help ~= "" then
@@ -98,6 +99,7 @@ end
 
 -------------------------------------------------------------------------------------------------
 function AppendDomainToHelp(item)
+	if not item.domain then return end
 	if not item.help then
 		item.help = ""
 	elseif item.help ~= "" then
